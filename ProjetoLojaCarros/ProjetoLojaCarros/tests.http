@@ -1,0 +1,19 @@
+@baseUrl = http://localhost:5000
+
+### GET todos os carros
+GET {{baseUrl}}/api/carros
+
+### GET carro por id
+GET {{baseUrl}}/api/carros/1
+
+### POST novo carro
+POST {{baseUrl}}/api/carros
+Content-Type: application/json
+
+{
+  "id": 0,
+  "marca": "Volkswagen",
+  "modelo": "Gol",
+  "ano": 2020,
+  "preco": 45000
+}

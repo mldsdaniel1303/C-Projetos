@@ -1,0 +1,6 @@
+C:\Users\danie\OneDrive\Área de Trabalho\ProjetoLojaCarros\ProjetoLojaCarros\ApiCarros\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\danie\OneDrive\Área de Trabalho\ProjetoLojaCarros\ProjetoLojaCarros\ApiCarros\obj\Debug\net8.0\ApiCarros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danie\OneDrive\Área de Trabalho\ProjetoLojaCarros\ProjetoLojaCarros\ApiCarros\obj\Debug\net8.0\ApiCarros.AssemblyInfoInputs.cache
+C:\Users\danie\OneDrive\Área de Trabalho\ProjetoLojaCarros\ProjetoLojaCarros\ApiCarros\obj\Debug\net8.0\ApiCarros.AssemblyInfo.cs
+C:\Users\danie\OneDrive\Área de Trabalho\ProjetoLojaCarros\ProjetoLojaCarros\ApiCarros\obj\Debug\net8.0\ApiCarros.csproj.CoreCompileInputs.cache
+C:\Users\danie\OneDrive\Área de Trabalho\ProjetoLojaCarros\ProjetoLojaCarros\ApiCarros\obj\Debug\net8.0\ApiCarros.MvcApplicationPartsAssemblyInfo.cache
